@@ -5,4 +5,8 @@ logs/
 .DS_Store
 coverage/
 .eslintcache
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
